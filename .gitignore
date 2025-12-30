@@ -1,0 +1,11 @@
+# IDE 配置
+*.iml
+.idea/
+*.class
+
+# Python 临时文件
+__pycache__/
+*.pyc
+
+# 数据或模型
+data/
